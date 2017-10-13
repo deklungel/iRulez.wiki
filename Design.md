@@ -2,9 +2,9 @@ Even een overzicht van hoe ver we met de Python Code staan.
 
 Er zijn momenteel 3 services
 
--	button.py
--	relative_convertor.py
--	timer.py
+* button.py
+* relative_convertor.py
+* timer.py
 
 Al deze services moeten runnen voor een correcte werking.
 relatieve acties: hier zeggen we welke pin hoog of laag moeten zijn volgens de acties. Dit houd geen rekening met de huidige toestand van de pins.
@@ -29,8 +29,8 @@ De relative_convertor.py heeft ook 2 taken
 
 
 De timer.py heeft ook 2 taken
-* -	Het subscriben  van /action/relative/timer topics. Als deze topics binnen komen gaat hij een timer starten voor X sec. Als deze timer afloopt gaat hij een iRulezIO16/DEMO/action/relative publish doen naar de relative_convertor.py 
-* -	Het subscriben  /action/relative tropics. Wanneer hier een bericht van binnen komt gaat de service checken als de pins die geïmpacteerd zijn voorkomen in een timer. Als dit het geval is wordt deze pin uit de timer(s) gehaald. Als de timer hierdoor leeg is wordt de timer gestopt en verwijdert. 
+Het subscriben  van /action/relative/timer topics. Als deze topics binnen komen gaat hij een timer starten voor X sec. Als *	deze timer afloopt gaat hij een iRulezIO16/DEMO/action/relative publish doen naar de relative_convertor.py 
+*	Het subscriben  /action/relative tropics. Wanneer hier een bericht van binnen komt gaat de service checken als de pins die geïmpacteerd zijn voorkomen in een timer. Als dit het geval is wordt deze pin uit de timer(s) gehaald. Als de timer hierdoor leeg is wordt de timer gestopt en verwijdert. 
 
 
 Er is ook nog een test_action.py. 
