@@ -19,15 +19,15 @@ De button.py gaat een lijst opstellen per arduino met relatieve acties in JSON  
 Als de delay 0 is gaat het gepubliceerd worden naar de relative_convertor.py met topic: iRulezIO16/DEMO/action/relative
 
 Op deze moment zijn er 2 manieren waarop de button.py een timer actie kan sturen.
-o	Een delay op een actie ->  Wordt het gepubliceerd naar de timer.py met topic: iRulezIO16/DEMO/action/relative/timer
-o	Een Timer op een ON/OFF actie  Bij een ON actie met timer 10 wordt en dan direct een actie gestuurd iRulezIO16/DEMO/action/relative met lijst van pins die ON moeten gaan. Er wordt dan ook een iRulezIO16/DEMO/action/relative/timer acties gestuurd met timer 10 en met de zelfde lijst van pins maar die dan OFF moeten gaan.
+*	Een delay op een actie ->  Wordt het gepubliceerd naar de timer.py met topic: iRulezIO16/DEMO/action/relative/timer
+*	Een Timer op een ON/OFF actie  Bij een ON actie met timer 10 wordt en dan direct een actie gestuurd iRulezIO16/DEMO/action/relative met lijst van pins die ON moeten gaan. Er wordt dan ook een iRulezIO16/DEMO/action/relative/timer acties gestuurd met timer 10 en met de zelfde lijst van pins maar die dan OFF moeten gaan.
 
 
 
 De relative_convertor.py heeft ook 2 taken
-* -	Het subscriben  van output statussen van de arduino’s dit is nodig voor een relative update naar absolute kunnen om te vormen. 
+*	Het subscriben  van output statussen van de arduino’s dit is nodig voor een relative update naar absolute kunnen om te vormen. 
 
-* -	Het subscriben  van /action/relative topics. Als deze binnen komen gaat de service kijken wat de huidige pin toestand is van de arduino. En een nieuwe action opbouwen die het volledige register van de arduino gaat updaten. Deze ziet er zo uit: iRulezIO16/DEMO/action met payload 8E2 (binair:  0000 1000 1110 0010) Deze outputs moet de arduino dan hoog brengen.
+*	Het subscriben  van /action/relative topics. Als deze binnen komen gaat de service kijken wat de huidige pin toestand is van de arduino. En een nieuwe action opbouwen die het volledige register van de arduino gaat updaten. Deze ziet er zo uit: iRulezIO16/DEMO/action met payload 8E2 (binair:  0000 1000 1110 0010) Deze outputs moet de arduino dan hoog brengen.
 
 
 
