@@ -36,7 +36,7 @@ Het subscriben  van /action/relative/timer topics. Als deze topics binnen komen 
 *	Het subscriben  /action/relative tropics. Wanneer hier een bericht van binnen komt gaat de service checken als de pins die geïmpacteerd zijn voorkomen in een timer. Als dit het geval is wordt deze pin uit de timer(s) gehaald. Als de timer hierdoor leeg is wordt de timer gestopt en verwijdert. 
 
 
-Er is ook nog een test_action.py. 
+Er is ook nog een test_action.py.
 Hier kan je een button mee simuleren. Dit gebruik je als volgt:
 Arduino name? <DEMO|virtual_IO_Board> DEMO
 Numver of pins? <16|20>16
