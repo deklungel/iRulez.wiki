@@ -10,6 +10,7 @@ Al deze services moeten runnen voor een correcte werking.
 relatieve acties: hier zeggen we welke pin hoog of laag moeten zijn volgens de acties. Dit houd geen rekening met de huidige toestand van de pins.
 Absolute acties: hier zeggen we hoe het volledig register van een arduino er moet uitzien.
 
+
 De button.py heeft 2 taken. 
 * Het subscriben  van output statussen van de arduino’s, dit is nodig voor de condities
 
@@ -22,10 +23,12 @@ o	Een delay op een actie ->  Wordt het gepubliceerd naar de timer.py met topic: 
 o	Een Timer op een ON/OFF actie  Bij een ON actie met timer 10 wordt en dan direct een actie gestuurd iRulezIO16/DEMO/action/relative met lijst van pins die ON moeten gaan. Er wordt dan ook een iRulezIO16/DEMO/action/relative/timer acties gestuurd met timer 10 en met de zelfde lijst van pins maar die dan OFF moeten gaan.
 
 
+
 De relative_convertor.py heeft ook 2 taken
 * -	Het subscriben  van output statussen van de arduino’s dit is nodig voor een relative update naar absolute kunnen om te vormen. 
 
 * -	Het subscriben  van /action/relative topics. Als deze binnen komen gaat de service kijken wat de huidige pin toestand is van de arduino. En een nieuwe action opbouwen die het volledige register van de arduino gaat updaten. Deze ziet er zo uit: iRulezIO16/DEMO/action met payload 8E2 (binair:  0000 1000 1110 0010) Deze outputs moet de arduino dan hoog brengen.
+
 
 
 De timer.py heeft ook 2 taken
